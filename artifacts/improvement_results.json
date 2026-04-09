@@ -1,0 +1,1 @@
+{"baseline": {"Model": "Random Forest", "Accuracy": 0.9561, "Precision (Malignant)": 0.9512, "Recall (Malignant)": 0.9286, "F1-Score (Malignant)": 0.9398}, "tuned": {"Model": "Random Forest (Tuned)", "Accuracy": 0.9561, "Precision (Malignant)": 0.9512, "Recall (Malignant)": 0.9286, "F1-Score (Malignant)": 0.9398}}
